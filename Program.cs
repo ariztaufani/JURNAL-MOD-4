@@ -6,6 +6,7 @@ namespace Modul4_103022400043
     {
         static void Main(string[] args) 
         {
+            Console.WriteLine(" Kode Paket");
 
             KodePaket paket = new KodePaket();
             Console.WriteLine("Basic : " + paket.getKodePaket("Basic"));
@@ -18,6 +19,18 @@ namespace Modul4_103022400043
             Console.WriteLine("Business : " + paket.getKodePaket("Business"));
             Console.WriteLine("Student : " + paket.getKodePaket("Student"));
             Console.WriteLine("Traveler : " + paket.getKodePaket("Traveler"));
+
+            Console.WriteLine(" ");
+
+            Console.WriteLine(" Mesin Kopi ");
+            MesinKopi mesin = new MesinKopi();
+
+            mesin.PowerOn();
+            mesin.StartBrew();
+            mesin.FinishBrew();
+            mesin.StartMaintenance();
+            mesin.FinishMaintenance();
+            mesin.PowerOff();
 
             Console.ReadLine();
         }
